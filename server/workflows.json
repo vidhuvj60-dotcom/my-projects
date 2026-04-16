@@ -1,0 +1,25 @@
+[
+  {
+    "id": "f4d5f8c2-86f4-4ce6-b505-e2ea2ff4aa11",
+    "name": "Example: Validate Score and Call API",
+    "steps": [
+      {
+        "id": "3ad44d2f-70e4-483d-8eb8-f55f9175f6f7",
+        "type": "condition",
+        "config": {
+          "field": "score",
+          "operator": ">",
+          "value": 50
+        }
+      },
+      {
+        "id": "4de08ab9-8e66-4306-a2bd-e6b7384ea242",
+        "type": "api",
+        "config": {
+          "method": "GET",
+          "url": "https://jsonplaceholder.typicode.com/todos/1"
+        }
+      }
+    ]
+  }
+]
